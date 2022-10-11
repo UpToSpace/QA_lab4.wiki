@@ -49,6 +49,9 @@ URL: belita-shop.by
 
 Шаги:
 1. Нажать на кнопку 'Восстановить'
+Ожидаемый результат: Выбранный элемент был удален.  
+Полученный результат: Выбранный элемент был удален.  
+**Статус: Пройден успешно.**
 
 ![image](https://user-images.githubusercontent.com/79967187/195046891-96c5b7ac-a506-4242-87aa-7e0ddde40aac.png)
 ![image](https://user-images.githubusercontent.com/79967187/195047086-aec2f795-b493-4ecc-9301-24e7d91ebbbb.png)
